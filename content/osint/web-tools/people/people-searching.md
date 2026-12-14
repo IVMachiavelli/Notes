@@ -4,6 +4,7 @@ draft: false
 ---
 - [Profile Engine](http://profileengine.com/)<br>
 - [Catfish](https://socialcatfish.com)<br>
+- [UserSearch](https://usersearch.com/) - Username, email and phone research with public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.<br>
 - [Neighbor Report](http://neighbor.report/)<br>
 - [Next Door](https://nextdoor.com/)<br>
 - [Transparent California](http://transparentcalifornia.com)<br>
